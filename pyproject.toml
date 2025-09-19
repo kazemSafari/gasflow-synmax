@@ -1,0 +1,78 @@
+[tool.poetry]
+name = "synmax-interview"
+version = "0.1.0"
+description = "Synmax Interview Project"
+authors = ["Assistant"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+
+# Core packages - matching requirements.txt versions
+numpy = "1.26.4"
+pandas = "2.3.2"
+matplotlib = "3.10.6"
+seaborn = "0.13.2"
+scikit-learn = "1.7.2"
+scipy = "1.16.2"
+shap = "0.45.0"
+faiss-cpu = "1.12.0"
+
+# Core utilities - exact versions from requirements.txt
+duckdb = "1.4.0"
+polars = "1.33.1"
+pyarrow = "21.0.0"
+click = "8.2.1"
+rich = "14.1.0"
+pydantic = "2.11.9"
+requests = "2.32.3"
+python-dotenv = "1.1.1"
+tabulate = "0.9.0"
+loguru = "0.7.3"
+tqdm = "4.67.1"
+beautifulsoup4 = "4.13.5"
+
+# Visualization and web - exact versions from requirements.txt
+folium = "0.20.0"
+plotly = "6.3.0"
+streamlit = "1.49.1"
+dash = "3.2.0"
+dash-bootstrap-components = "2.0.4"
+dash-bootstrap-templates = "2.1.0"
+
+# Time series and analytics - exact versions from requirements.txt
+ruptures = "1.1.10"
+prophet = "1.1.7"
+statsmodels = "0.14.5"
+
+# LLM support - exact versions from requirements.txt
+openai = "1.108.0"
+anthropic = "0.68.0"
+tiktoken = "0.11.0"
+
+# Web framework and API support - from requirements.txt
+fastapi = "0.115.6"
+uvicorn = "0.32.1"
+
+# Additional dependencies from requirements.txt
+duckduckgo-search = ">=6.2.6"
+pyyaml = ">=6.0.1"
+feedparser = ">=6.0.11"
+gnews = ">=0.3.7"
+haystack-ai = ">=0.10.0"
+rapidfuzz = ">=3.0.0"
+networkx = ">=3.0.0"
+spacy = ">=3.4.0"
+python-Levenshtein = ">=0.20.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "8.4.2"
+black = "25.1.0"
+flake8 = "7.3.0"
+mypy = "1.18.1"
+pre-commit = "4.3.0"
+poetry = "2.2.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

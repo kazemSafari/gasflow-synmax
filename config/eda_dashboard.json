@@ -1,0 +1,92 @@
+{
+  "dashboard": {
+    "title": "Natural Gas Pipeline EDA Dashboard",
+    "description": "Comprehensive exploratory data analysis of natural gas pipeline operations",
+    "version": "1.0.0"
+  },
+  "data": {
+    "source_file": "data_transformed/canonical_dataset.parquet",
+    "excluded_columns": ["latitude", "longitude", "country_name"]
+  },
+  "output": {
+    "base_dir": "results/eda_dashboard",
+    "figure_format": "png",
+    "figure_dpi": 150,
+    "figure_size": [12, 8]
+  },
+  "analyses": {
+    "market_share": {
+      "enabled": true,
+      "title": "Market Share Analysis",
+      "description": "Pipeline operator market dominance by volume and transactions",
+      "top_n_operators": 15,
+      "min_market_share_threshold": 0.01
+    },
+    "geographic": {
+      "enabled": true,
+      "title": "Geographic Distribution",
+      "description": "State and regional activity concentration analysis",
+      "regional_mapping": {
+        "Southwest": ["TX", "LA", "OK", "AR", "NM"],
+        "Northeast": ["PA", "NY", "NJ", "CT", "MA", "ME", "VT", "NH", "RI"],
+        "West": ["CA", "WA", "OR", "NV", "ID", "UT", "AZ", "CO", "WY", "MT"],
+        "Midwest": ["IL", "IN", "OH", "MI", "WI", "MN", "IA", "MO", "ND", "SD", "NE", "KS"],
+        "Southeast": ["FL", "GA", "NC", "SC", "VA", "WV", "KY", "TN", "AL", "MS"]
+      }
+    },
+    "transaction_flow": {
+      "enabled": true,
+      "title": "Transaction Flow Balance",
+      "description": "Receipt vs Delivery patterns by category",
+      "flow_categories": ["LDC", "Interconnect", "Production", "Storage"]
+    },
+    "network_topology": {
+      "enabled": true,
+      "title": "Network Topology",
+      "description": "Hub identification and pipeline interconnections",
+      "top_n_hubs": 20,
+      "min_connections": 5
+    },
+    "volume_patterns": {
+      "enabled": true,
+      "title": "Volume Patterns",
+      "description": "Statistical distribution and outlier analysis",
+      "outlier_percentiles": [1, 99],
+      "volume_bins": 50
+    },
+    "temporal_patterns": {
+      "enabled": true,
+      "title": "Temporal Patterns", 
+      "description": "Monthly, seasonal, and weekday patterns",
+      "seasonal_grouping": {
+        "Winter": [12, 1, 2],
+        "Spring": [3, 4, 5],
+        "Summer": [6, 7, 8],
+        "Fall": [9, 10, 11]
+      }
+    },
+    "correlations": {
+      "enabled": true,
+      "title": "Cross-Variable Correlations",
+      "description": "Key business metric relationships",
+      "correlation_threshold": 0.3,
+      "numeric_columns": ["scheduled_quantity", "er_confidence"]
+    },
+    "market_structure": {
+      "enabled": true,
+      "title": "Regional Market Structure",
+      "description": "Market concentration indices and competitive landscape",
+      "hhi_thresholds": {
+        "competitive": 1500,
+        "moderately_concentrated": 2500,
+        "highly_concentrated": 10000
+      }
+    }
+  },
+  "styling": {
+    "color_palette": "husl",
+    "font_size": 10,
+    "grid": true,
+    "style": "default"
+  }
+}

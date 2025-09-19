@@ -1,0 +1,47 @@
+{
+  "stages": {
+    "raw": {
+      "required_columns": [
+        "pipeline_name",
+        "loc_name",
+        "connecting_pipeline",
+        "connecting_entity",
+        "eff_gas_day",
+        "state",
+        "county",
+        "scheduled_quantity",
+        "rec_del_sign"
+      ],
+      "constraints": {
+        "eff_gas_day": {"type": "date", "nullable": false},
+        "rec_del_sign": {"domain": [-1, 1], "nullable": false},
+        "scheduled_quantity": {"type": "number", "nullable": true}
+      }
+    },
+    "stage1": {
+      "description": "Schema/types enforced, text normalized, exact-row deduped.",
+      "prohibitions": ["no imputation on ER key columns"],
+      "er_keys": ["pipeline_name", "loc_name", "connecting_pipeline", "connecting_entity"]
+    },
+    "stage3": {
+      "description": "Entity resolution applied.",
+      "add_columns": [
+        "entity_id",
+        "entity_name_canonical",
+        "er_confidence",
+        "er_status"
+      ],
+      "constraints": {
+        "er_confidence": {"type": "number", "range": [0, 1]},
+        "er_status": {"domain": ["accepted", "review", "rejected", "unresolved"]}
+      }
+    },
+    "stage4": {
+      "description": "Within-entity dedupe and safe imputations with flags.",
+      "dedupe_key": ["entity_id", "eff_gas_day"],
+      "imputation_flags": true
+    }
+  }
+}
+
+

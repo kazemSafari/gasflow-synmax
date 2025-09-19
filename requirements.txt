@@ -1,0 +1,71 @@
+# Core dependencies
+duckdb==1.4.0
+polars==1.33.1
+pyarrow==21.0.0
+click==8.2.1
+rich==14.1.0
+pydantic==2.11.9
+requests==2.32.3
+python-dotenv==1.1.1
+tabulate==0.9.0
+tqdm==4.67.1
+beautifulsoup4==4.13.5
+
+duckduckgo-search>=6.2.6
+pyyaml>=6.0.1
+feedparser>=6.0.11
+gnews>=0.3.7
+haystack-ai>=0.10.0
+haystack-ai[tavily]>=0.10.0
+rapidfuzz>=3.0.0
+networkx>=3.0.0
+spacy>=3.4.0
+
+# Data analysis essentials (from requirements.txt)
+pandas==2.3.2
+numpy==1.26.4
+matplotlib==3.10.6
+seaborn==0.13.2
+folium==0.20.0
+plotly==6.3.0
+streamlit==1.49.1
+dash==3.2.0
+dash-bootstrap-components==2.0.4
+dash-bootstrap-templates==2.1.0
+
+# Anomaly detection and time series (from requirements.txt + guide.md)  
+ruptures==1.1.10
+prophet==1.1.7
+
+# Logging
+loguru==0.7.3
+
+# LLM support (optional)
+openai==1.108.0
+anthropic==0.68.0
+tiktoken==0.11.0
+
+# Advanced analytics
+scikit-learn==1.7.2
+scipy==1.16.2
+statsmodels==0.14.5
+shap==0.45.0
+
+# FAISS for similarity search (CPU version)
+faiss-cpu==1.12.0
+
+# Development dependencies
+pytest==8.4.2
+black==25.1.0
+flake8==7.3.0
+mypy==1.18.1
+pre-commit==4.3.0
+poetry==2.2.0
+
+
+python-Levenshtein>=0.20.0
+
+# Web framework and API support
+fastapi==0.115.6
+uvicorn==0.32.1
+

@@ -1,0 +1,170 @@
+# Trend Analysis Configuration
+# Natural Gas Pipeline Data - Comprehensive Trend Analysis System
+
+# Analysis Scope
+analysis_scope:
+  pipeline_focus: "top_20"  # Focus on top 20 pipelines by volume
+  use_canonical_names: true  # Use entity-resolved canonical pipeline names
+  date_range:
+    start: "2022-01-01"
+    end: "2025-07-31"
+  
+# Pipeline Selection Criteria
+pipeline_selection:
+  ranking_metric: "total_volume"  # Rank by total scheduled quantity volume
+  top_n: 20
+  min_days_active: 30  # Minimum days of activity to be included
+  
+# Time Granularity Analysis
+time_granularity:
+  daily:
+    enabled: true
+    aggregation_method: "sum"  # sum, mean, median for netflow
+    include_weekends: true
+  weekly:
+    enabled: true
+    week_start: "monday"  # monday or sunday
+    aggregation_method: "sum"
+  monthly:
+    enabled: true
+    aggregation_method: "sum"
+  quarterly:
+    enabled: true
+    aggregation_method: "sum"
+  yearly:
+    enabled: true
+    aggregation_method: "sum"
+
+# Trend Analysis Types
+trend_analysis:
+  long_term_trends:
+    enabled: true
+    methods: ["linear_regression", "polynomial_fit", "exponential_smoothing"]
+    polynomial_degree: 3
+    
+  seasonal_patterns:
+    enabled: true
+    methods: ["seasonal_decompose", "fourier_analysis", "seasonal_trend_loess"]
+    seasonal_periods: [7, 30, 90, 365]  # daily, monthly, quarterly, yearly cycles
+    
+  volatility_analysis:
+    enabled: true
+    metrics: ["rolling_std", "garch", "coefficient_variation", "interquartile_range"]
+    rolling_windows: [7, 30, 90]  # days
+    
+  change_point_detection:
+    enabled: true
+    methods: ["ruptures", "pelt", "dynp"]
+    min_size: 30  # minimum segment size in days
+    
+  growth_analysis:
+    enabled: true
+    metrics: ["yoy_growth", "mom_growth", "cagr", "rolling_growth"]
+    rolling_periods: [30, 90, 365]
+
+# Statistical Methods
+statistical_methods:
+  moving_averages:
+    enabled: true
+    windows: [7, 14, 30, 60, 90, 180, 365]  # days
+    types: ["simple", "exponential", "weighted"]
+    
+  decomposition:
+    enabled: true
+    methods: ["additive", "multiplicative", "stl"]
+    seasonal_period: 365
+    
+  smoothing:
+    enabled: true
+    methods: ["savgol", "lowess", "exponential"]
+    savgol_window: 31
+    savgol_polyorder: 3
+    lowess_frac: 0.1
+
+# Netflow Analysis Focus
+netflow_analysis:
+  absolute_netflow:
+    enabled: true
+    calculation: "signed_quantity_sum"  # Sum of (scheduled_quantity * rec_del_sign)
+    
+  pipeline_utilization:
+    enabled: true
+    metrics: ["capacity_ratio", "utilization_variance", "peak_utilization"]
+    capacity_estimation_method: "historical_max"
+    
+  directional_analysis:
+    enabled: true
+    separate_receipts_deliveries: true
+    flow_balance_analysis: true
+    dominant_direction_analysis: true
+
+# Output Configuration
+output:
+  formats: ["csv", "json", "xlsx", "png", "html", "parquet"]
+  
+  reports:
+    system_wide_summary: true
+    individual_pipeline_reports: true
+    comparative_analysis: true
+    executive_summary: true
+    
+  visualizations:
+    static_plots: true
+    interactive_plots: true
+    dashboard: true
+    
+  file_structure:
+    base_dir: "results/trend_analysis"
+    subdirs:
+      system_wide: "system_wide"
+      individual: "individual_pipelines"
+      comparative: "comparative"
+      dashboard: "dashboard"
+      reports: "reports"
+
+# Visualization Settings
+visualization:
+  style: "seaborn-v0_8-whitegrid"
+  color_palette: "husl"
+  figure_size: [14, 8]
+  dpi: 300
+  save_formats: ["png", "svg", "pdf"]
+  
+  interactive:
+    library: "plotly"  # plotly, bokeh, altair
+    theme: "plotly_white"
+    show_hover_data: true
+    enable_zoom: true
+    enable_pan: true
+    
+  dashboard:
+    library: "streamlit"  # streamlit, dash, panel
+    auto_refresh: false
+    cache_data: true
+    sidebar_filters: true
+
+# Performance Settings
+performance:
+  chunk_size: 100000  # Records to process in chunks
+  parallel_processing: true
+  max_workers: 4
+  memory_optimization: true
+  cache_intermediate: true
+  
+# Quality Thresholds
+quality_thresholds:
+  min_data_coverage: 0.8  # Minimum 80% data coverage for trend analysis
+  max_missing_consecutive_days: 7
+  outlier_detection:
+    enabled: true
+    method: "iqr"  # iqr, zscore, isolation_forest
+    threshold: 3.0
+    
+# Metadata
+metadata:
+  version: "1.0.0"
+  description: "Comprehensive trend analysis configuration for natural gas pipeline netflow data"
+  author: "Data Analysis System"
+  created: "2024-09-17"
+  data_source: "canonical_dataset.parquet"
+  entity_resolution: "applied"

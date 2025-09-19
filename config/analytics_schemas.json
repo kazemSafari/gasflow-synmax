@@ -1,0 +1,69 @@
+{
+  "patterns": {
+    "columns": {
+      "cluster_id": "string",
+      "method": "string",
+      "features_used": "string",
+      "entity_count": "integer",
+      "coverage_share": "number",
+      "top_signals": "string",
+      "metrics_summary": "string",
+      "created_at": "datetime"
+    },
+    "required": [
+      "cluster_id",
+      "method",
+      "features_used",
+      "entity_count",
+      "coverage_share",
+      "created_at"
+    ]
+  },
+  "anomalies": {
+    "columns": {
+      "entity_id": "string",
+      "entity_name_canonical": "string",
+      "date": "date",
+      "metric": "string",
+      "value": "number",
+      "expected_baseline": "number",
+      "deviation_pct": "number",
+      "severity": "string",
+      "rule_type": "string",
+      "window": "string",
+      "evidence_link": "string",
+      "created_at": "datetime"
+    },
+    "required": [
+      "entity_id",
+      "date",
+      "metric",
+      "value",
+      "deviation_pct",
+      "severity",
+      "rule_type",
+      "created_at"
+    ]
+  },
+  "hypotheses": {
+    "columns": {
+      "hypothesis_id": "string",
+      "statement": "string",
+      "drivers_considered": "string",
+      "supporting_evidence": "string",
+      "confidence": "number",
+      "limitations": "string",
+      "slice_filter": "string",
+      "created_at": "datetime"
+    },
+    "required": [
+      "hypothesis_id",
+      "statement",
+      "supporting_evidence",
+      "confidence",
+      "created_at"
+    ]
+  }
+}
+
+

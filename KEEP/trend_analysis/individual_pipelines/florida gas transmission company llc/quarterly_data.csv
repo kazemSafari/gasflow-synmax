@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,"florida gas transmission company, llc",216399643.0,735706367.0,34754
+2022-04-01,"florida gas transmission company, llc",274439900.0,853255506.0,36120
+2022-07-01,"florida gas transmission company, llc",339017457.0,985935039.0,36850
+2022-10-01,"florida gas transmission company, llc",257142546.0,779075838.0,36240
+2023-01-01,"florida gas transmission company, llc",272149969.0,775720617.0,36829
+2023-04-01,"florida gas transmission company, llc",292916602.0,879358870.0,37291
+2023-07-01,"florida gas transmission company, llc",313750123.0,977040601.0,37734
+2023-10-01,"florida gas transmission company, llc",278299266.0,795212724.0,37849
+2024-01-01,"florida gas transmission company, llc",278780837.0,806134585.0,25850
+2024-04-01,"florida gas transmission company, llc",294803128.0,870263406.0,21434
+2024-07-01,"florida gas transmission company, llc",358155904.0,1021241804.0,21306
+2024-10-01,"florida gas transmission company, llc",298426582.0,862895836.0,21522
+2025-01-01,"florida gas transmission company, llc",290757062.0,823278812.0,21426
+2025-04-01,"florida gas transmission company, llc",293560407.0,862290023.0,21738
+2025-07-01,"florida gas transmission company, llc",122368349.0,346218139.0,7649

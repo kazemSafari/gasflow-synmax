@@ -1,0 +1,11 @@
+{
+  "created_at": "2025-09-19T04:54:39.221586",
+  "total_computation_time": 18.644011974334717,
+  "total_cache_size_kb": 40.6748046875,
+  "components": [
+    "category_analysis.json",
+    "state_analysis.json",
+    "detailed_state_stats.json",
+    "regional_data.json"
+  ]
+}

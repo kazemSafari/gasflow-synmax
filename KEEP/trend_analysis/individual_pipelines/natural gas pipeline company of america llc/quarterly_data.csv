@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,natural gas pipeline company of america llc,14871083.0,1057744971.0,58986
+2022-04-01,natural gas pipeline company of america llc,12305217.0,930859635.0,59627
+2022-07-01,natural gas pipeline company of america llc,-2952012.0,944750794.0,60151
+2022-10-01,natural gas pipeline company of america llc,-14864257.0,1056438927.0,60232
+2023-01-01,natural gas pipeline company of america llc,20034019.0,1061555663.0,59545
+2023-04-01,natural gas pipeline company of america llc,17556958.0,986188504.0,60363
+2023-07-01,natural gas pipeline company of america llc,-1941246.0,1033180858.0,61236
+2023-10-01,natural gas pipeline company of america llc,-7932129.0,1119530611.0,61355
+2024-01-01,natural gas pipeline company of america llc,4470047.0,1091827757.0,60748
+2024-04-01,natural gas pipeline company of america llc,8309819.0,942246517.0,60898
+2024-07-01,natural gas pipeline company of america llc,-2854286.0,1045666528.0,61901
+2024-10-01,natural gas pipeline company of america llc,4631888.0,1052020344.0,62027
+2025-01-01,natural gas pipeline company of america llc,5260015.0,1099770163.0,60685
+2025-04-01,natural gas pipeline company of america llc,22826768.0,1058806618.0,61764
+2025-07-01,natural gas pipeline company of america llc,-6744044.0,339214566.0,20365

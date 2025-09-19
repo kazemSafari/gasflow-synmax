@@ -1,0 +1,71 @@
+{
+  "data": {
+    "input_file": "../data/pipeline.parquet",
+    "target_columns": ["pipeline_name", "loc_name", "connecting_pipeline", "connecting_entity"],
+    "output_directory": "results"
+  },
+  "performance": {
+    "max_workers": 6,
+    "chunk_size": 100,
+    "enable_multiprocessing": true,
+    "memory_limit_gb": 8
+  },
+  "matching": {
+    "fuzzy_matching": {
+      "similarity_threshold": 0.92,
+      "high_similarity_threshold": 0.95,
+      "method": "ratio",
+      "chunk_size": 100,
+      "max_workers": 6,
+      "algorithms": ["ratio", "token_sort", "levenshtein", "jaro_winkler"]
+    },
+    "semantic_matching": {
+      "similarity_threshold": 0.7,
+      "use_spacy": true,
+      "spacy_model": "en_core_web_sm",
+      "enable_ner": true,
+      "business_domain_patterns": true
+    },
+    "cross_column_matching": {
+      "similarity_threshold": 0.92,
+      "exact_threshold": 1.0,
+      "high_threshold": 0.95,
+      "enable_business_logic": true,
+      "validate_matches": true
+    }
+  },
+  "canonical_selection": {
+    "prefer_longer_names": true,
+    "prefer_proper_case": true,
+    "prefer_legal_entities": true,
+    "penalize_acronyms": true,
+    "business_term_bonus": 5,
+    "legal_entity_bonus": 15
+  },
+  "output": {
+    "save_individual_mappings": true,
+    "save_unified_lookup": true,
+    "save_statistics": true,
+    "save_execution_log": true,
+    "generate_summary_report": true,
+    "formats": ["csv", "json", "md"]
+  },
+  "logging": {
+    "level": "INFO",
+    "enable_progress_tracking": true,
+    "log_timing": true,
+    "log_statistics": true
+  },
+  "validation": {
+    "enable_cross_validation": true,
+    "suspicious_match_detection": true,
+    "length_ratio_threshold": 0.3,
+    "token_similarity_threshold": 0.2
+  },
+  "experimental": {
+    "enable_intelligent_sampling": true,
+    "sample_size_large_datasets": 50000,
+    "enable_progressive_filtering": true,
+    "enable_graph_clustering": true
+  }
+}

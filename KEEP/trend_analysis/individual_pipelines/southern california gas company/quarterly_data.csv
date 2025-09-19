@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,southern california gas company,-7943095.0,996539839.0,1980
+2022-04-01,southern california gas company,13855879.0,827014655.0,2002
+2022-07-01,southern california gas company,926883.0,920169485.0,2024
+2022-10-01,southern california gas company,-28446365.0,1009135711.0,2024
+2023-01-01,southern california gas company,-25522590.0,1091978486.0,1920
+2023-04-01,southern california gas company,29781337.0,844358469.0,1911
+2023-07-01,southern california gas company,28809551.0,905430435.0,1932
+2023-10-01,southern california gas company,18438521.0,959487389.0,2205
+2024-01-01,southern california gas company,-10975864.0,1019270364.0,2184
+2024-04-01,southern california gas company,8270076.0,769472040.0,2184
+2024-07-01,southern california gas company,-82109.0,837224195.0,2208
+2024-10-01,southern california gas company,-2803986.0,902273308.0,2216
+2025-01-01,southern california gas company,-27293857.0,923038295.0,2163
+2025-04-01,southern california gas company,22898793.0,774245457.0,2184
+2025-07-01,southern california gas company,7305948.0,249156600.0,744

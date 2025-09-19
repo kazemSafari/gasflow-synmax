@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,"gulf south pipeline company, lp",102463413.0,1528745477.0,66234
+2022-04-01,"gulf south pipeline company, lp",95122095.0,1432898055.0,66547
+2022-07-01,"gulf south pipeline company, lp",118259887.0,1339229797.0,67116
+2022-10-01,"gulf south pipeline company, lp",132634014.0,1271274426.0,67084
+2023-01-01,"gulf south pipeline company, lp",137154976.0,1330858054.0,65950
+2023-04-01,"gulf south pipeline company, lp",123942344.0,1713073652.0,67048
+2023-07-01,"gulf south pipeline company, lp",146323794.0,1721833516.0,67502
+2023-10-01,"gulf south pipeline company, lp",10617310.0,1842428638.0,69645
+2024-01-01,"gulf south pipeline company, lp",27450994.0,1761995374.0,69516
+2024-04-01,"gulf south pipeline company, lp",50671003.0,1822516155.0,69453
+2024-07-01,"gulf south pipeline company, lp",53265211.0,1931587715.0,70274
+2024-10-01,"gulf south pipeline company, lp",56607538.0,1879659762.0,70353
+2025-01-01,"gulf south pipeline company, lp",43106420.0,1941529702.0,68618
+2025-04-01,"gulf south pipeline company, lp",46834799.0,1935735891.0,68879
+2025-07-01,"gulf south pipeline company, lp",13419139.0,691000149.0,23450

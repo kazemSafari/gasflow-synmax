@@ -1,0 +1,254 @@
+# gas_incident_keywords.yaml
+version: 1
+since: "2022-01-01"
+domains:
+
+  pipeline_operations_failures:
+    - leak
+    - methane leak
+    - rupture
+    - line break
+    - pipeline breakage
+    - explosion
+    - blast
+    - fire
+    - ignition
+    - overpressure
+    - pressure surge
+    - pressure drop
+    - valve failure
+    - compressor failure
+    - compressor station outage
+    - pigging incident
+    - corrosion
+    - crack
+    - weld defect
+    - integrity dig
+    - emergency shutdown
+    - shutdown
+    - forced outage
+    - unplanned outage
+    - planned maintenance
+    - integrity management
+    - inline inspection
+    - hydrotest
+
+  external_damage_security:
+    - excavation damage
+    - third-party strike
+    - heavy equipment strike
+    - construction accident
+    - vehicle impact
+    - vandalism
+    - sabotage
+    - terrorism
+    - bomb threat
+    - cyberattack
+    - ransomware
+    - hacking
+    - scada failure
+    - control system failure
+
+  energy_market_financial:
+    - stock price drop
+    - equity selloff
+    - profit warning
+    - guidance cut
+    - commodity spike
+    - futures volatility
+    - price dislocation
+    - basis blowout
+    - market disruption
+    - trading halt
+    - capacity curtailment
+    - capacity reduction
+    - constraint
+    - congestion
+    - nomination cut
+    - imbalance
+    - shortage
+    - shortfall
+    - force majeure
+    - declaration of force majeure
+    - capacity recall
+
+  weather_environmental:
+    - cold snap
+    - polar vortex
+    - deep freeze
+    - arctic blast
+    - heatwave
+    - hurricane
+    - tropical storm
+    - flooding
+    - flash flood
+    - wildfire
+    - drought
+    - earthquake
+    - landslide
+    - mudslide
+    - permafrost thaw
+    - extreme weather
+    - severe storm
+    - winter storm
+    - ice storm
+    - lightning strike
+    - high winds
+    - environmental incident
+    - environmental hazard
+    - methane release
+    - greenhouse gas release
+    - contamination
+    - spill
+
+  political_geopolitical:
+    - war
+    - invasion
+    - military strike
+    - sanctions
+    - embargo
+    - blockade
+    - maritime blockade
+    - export ban
+    - export controls
+    - sabotage (geopolitical)
+    - terrorism (geopolitical)
+    - pipeline sabotage
+    - cross-border disruption
+    - border closure
+
+  regulatory_legal:
+    - ferc order
+    - ferc notice
+    - doe order
+    - epa action
+    - regulatory violation
+    - compliance violation
+    - penalty
+    - fine
+    - consent decree
+    - injunction
+    - moratorium
+    - permit denial
+    - permit suspension
+    - litigation
+    - lawsuit
+    - class action
+    - nerc alert
+
+  human_industrial:
+    - accident
+    - worker injury
+    - fatality
+    - casualty
+    - osha citation
+    - hazmat response
+    - emergency response
+    - evacuation
+    - shelter in place
+
+  energy_system_interdependency:
+    - power outage
+    - blackout
+    - brownout
+    - grid failure
+    - transmission outage
+    - substation fire
+    - refinery outage
+    - lng terminal outage
+    - lng terminal fire
+    - petrochemical explosion
+
+  macro_societal:
+    - recession
+    - inflation shock
+    - supply shock
+    - energy crisis
+    - famine
+    - humanitarian crisis
+
+# Query helpers (these get ANDed/ORed with above terms)
+context_terms:
+  - natural gas
+  - gas pipeline
+  - transmission pipeline
+  - interstate pipeline
+  - gathering system
+  - compressor station
+  - metering station
+
+# Pipeline names from our dataset (shortened versions for search)
+entities_example:
+  pipelines:
+    # Original examples
+    - Transcontinental
+    - Columbia Gas
+    - Dominion Energy Transmission
+    - ANR Pipeline
+    - Tennessee Gas Pipeline
+    - Texas Eastern
+    - Rockies Express
+    - Northern Natural
+    - Kinder Morgan
+    - TC Energy
+    - Enbridge
+    - Williams
+    # Our dataset pipeline names (top 50 most important)
+    - ANR
+    - Algonquin
+    - Alliance
+    - American Midstream
+    - Arkoma
+    - Bison
+    - Cameron
+    - Carolina
+    - Colorado Interstate
+    - Columbia
+    - Columbia Gulf
+    - Dominion
+    - East Tennessee
+    - Eastern Shore
+    - El Paso
+    - Empire
+    - Enable
+    - Equitrans
+    - Florida Gas
+    - Great Lakes
+    - Gulf South
+    - Gulf States
+    - Gulfstream
+    - Iroquois
+    - Kern River
+    - Kinder Morgan Illinois
+    - Kinder Morgan Louisiana
+    - Maritimes Northeast
+    - Midcontinent Express
+    - Millennium
+    - National Fuel
+    - Natural Gas Pipeline America
+    - Northern Border
+    - Northern Natural
+    - Northwest Pipeline
+    - Panhandle Eastern
+    - Portland Natural Gas
+    - Questar
+    - Rockies Express
+    - Ruby
+    - Sabal Trail
+    - Southern California Gas
+    - Southern Natural Gas
+    - Southern Star
+    - Tallgrass Interstate
+    - Tennessee
+    - Texas Eastern
+    - Texas Gas
+    - Transcontinental
+    - Transwestern
+    - Vector Pipeline
+  locations:
+    - Permian
+    - Marcellus
+    - Utica
+    - Haynesville
+    - Gulf Coast
+    - Henry Hub

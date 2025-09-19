@@ -1,0 +1,46 @@
+# Canonical news search configuration (free providers only)
+
+since: "2022-01-01"
+
+# Providers to use (ordered; ddg goes first)
+providers:
+  - gnrss
+  - gnews
+
+max_workers: 16
+max_per_query: 6
+max_per_entity: 20
+query_variants_per_entity: 4
+
+# Top-K context tokens per column for query building
+top_k_context:
+  er_connecting_entity_canonical: 2
+  er_loc_name_canonical: 2
+  state: 1
+
+# Add one recent rolling window query per entity (months). Set 0 to disable.
+recent_months: 3
+
+# Small, high-signal keyword seeds per category
+keywords:
+  operational_failures:
+    - shutdown
+    - outage
+    - curtailment
+    - "force majeure"
+  physical_incidents:
+    - leak
+    - rupture
+    - explosion
+    - fire
+  regulatory:
+    - PHMSA
+    - FERC
+    - order
+    - violation
+  environmental:
+    - spill
+    - contamination
+    - "methane release"
+
+

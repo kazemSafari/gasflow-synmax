@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,pacific gas and electric company,140857700.0,1292101700.0,3416
+2022-04-01,pacific gas and electric company,184280600.0,1261938600.0,3822
+2022-07-01,pacific gas and electric company,284657300.0,1423661300.0,3864
+2022-10-01,pacific gas and electric company,243164400.0,1437044400.0,3864
+2023-01-01,pacific gas and electric company,130244000.0,1377146000.0,3780
+2023-04-01,pacific gas and electric company,211365300.0,1395981300.0,3822
+2023-07-01,pacific gas and electric company,314883100.0,1509893100.0,3864
+2023-10-01,pacific gas and electric company,330833600.0,1458465600.0,3859
+2024-01-01,pacific gas and electric company,284643600.0,1479413600.0,3822
+2024-04-01,pacific gas and electric company,338511400.0,1323747400.0,3822
+2024-07-01,pacific gas and electric company,357783600.0,1438799600.0,3864
+2024-10-01,pacific gas and electric company,392667900.0,1512563900.0,3872
+2025-01-01,pacific gas and electric company,239475700.0,1342491700.0,3784
+2025-04-01,pacific gas and electric company,324502900.0,1346232900.0,3822
+2025-07-01,pacific gas and electric company,154554000.0,488748000.0,1302

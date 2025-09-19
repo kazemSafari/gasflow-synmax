@@ -1,0 +1,728 @@
+# gas_incident_keywords_expanded.yaml
+version: 2
+since: "2022-01-01"
+
+# --------------------------------------------------------------------------------
+# Gas pipeline incident/disruption vocabulary — broad, LLM-ready taxonomy
+# Grouped by domain → subdomain → terms
+# Use alongside context_terms/entities (bottom) to focus queries.
+# --------------------------------------------------------------------------------
+
+domains:
+
+  pipeline_operations:
+    general_failures:
+      - leak
+      - methane leak
+      - gas escape
+      - rupture
+      - line break
+      - pipeline breakage
+      - crack propagation
+      - burst
+      - explosion
+      - blast
+      - fire
+      - ignition
+      - flash fire
+      - overpressure
+      - pressure surge
+      - pressure drop
+      - depressurization
+      - relief valve lift
+      - relief valve failure
+      - blowdown
+      - emergency shutdown
+      - ESD activation
+      - shutdown
+      - forced outage
+      - unplanned outage
+      - planned outage
+      - derate
+      - capacity derating
+      - capacity reduction
+      - throughput reduction
+      - bottleneck
+      - constraint
+      - congestion
+      - curtailment
+      - nomination cut
+      - imbalance
+      - backhaul limitation
+      - receipt restriction
+      - delivery restriction
+      - linepack low
+      - linepack high
+      - system pack
+
+    integrity_management:
+      - integrity dig
+      - integrity assessment
+      - inline inspection
+      - ILI
+      - smart pig
+      - MFL inspection
+      - caliper pig
+      - geometry tool
+      - hydrotest
+      - hydrostatic test
+      - MAOP exceedance
+      - class location change
+      - HCA
+      - MCA
+      - PIR
+      - risk anomaly
+      - anomaly repair
+      - sleeve installation
+      - recoating
+      - coating repair
+      - coating disbondment
+      - SCC
+      - stress corrosion cracking
+      - MIC
+      - microbiologically influenced corrosion
+      - internal corrosion
+      - external corrosion
+      - corrosion under insulation
+      - CP loss
+      - cathodic protection failure
+      - rectifier failure
+      - DCVG
+      - CIS
+      - close interval survey
+      - seam failure
+      - ERW seam
+      - girth weld defect
+      - weld defect
+      - lamination
+      - dent with metal loss
+      - geohazard risk
+
+    construction_commissioning:
+      - hot tap
+      - tie-in
+      - cutover
+      - commissioning
+      - decommissioning
+      - purging
+      - inerting
+      - nitrogen purge
+      - air ingress
+      - pressure test failure
+      - flange leak
+      - gasket failure
+      - valve packing leak
+      - flange make-up issue
+      - torque nonconformance
+
+    third_party_damage_security:
+      - excavation damage
+      - third-party strike
+      - dig-in
+      - 811 ticket failure
+      - mismark
+      - heavy equipment strike
+      - HDD frac-out
+      - directional drilling blowout
+      - vehicular impact
+      - barge strike
+      - anchor strike
+      - vandalism
+      - theft of equipment
+      - sabotage
+      - terrorism
+      - bomb threat
+      - active shooter (facility)
+      - intrusion alarm
+
+    geotechnical_hydrology:
+      - erosion
+      - scour
+      - washout
+      - river bank failure
+      - channel migration
+      - free span exposure
+      - riverbed exposure
+      - subsidence
+      - settlement
+      - slope instability
+      - landslide
+      - rockfall
+      - frost heave
+      - permafrost thaw
+      - liquefaction
+      - sinkhole
+      - flooding
+      - storm surge
+      - coastal erosion
+
+    equipment_station_assets:
+      - compressor failure
+      - compressor surge
+      - turbine trip
+      - engine trip
+      - unit derate
+      - aftercooler failure
+      - lube oil system failure
+      - seal gas failure
+      - vibration trip
+      - filter separator bypass
+      - slug catcher upset
+      - dehydration unit failure
+      - TEG upset
+      - amine unit upset
+      - coalescer failure
+      - heater failure
+      - glycol leak
+      - meter failure
+      - orifice plate issue
+      - ultrasonic meter fault
+      - pressure regulator failure
+      - control valve failure
+      - block valve failure
+      - actuator fault
+      - PSV malfunction
+      - relief system failure
+      - flare pilot out
+      - flare stack failure
+      - fuel gas upset
+
+    control_scada_telecom:
+      - SCADA failure
+      - HMI blackout
+      - PLC fault
+      - RTU failure
+      - telemetry loss
+      - telecom outage
+      - fiber cut
+      - microwave link loss
+      - satellite link loss
+      - historian outage
+      - control system failure
+      - control room evacuation
+      - remote operations failover
+      - alarming failure
+      - setpoint error
+      - control logic error
+
+    cyber_incident:
+      - cyberattack
+      - ransomware
+      - malware infection
+      - credentials compromise
+      - phishing incident
+      - data breach
+      - DDoS
+      - ICS intrusion
+      - OT compromise
+      - zero-day exploit
+      - lateral movement
+      - incident response activation
+
+  operations_notices_bulletins:
+    ebb_communications:
+      - critical notice
+      - non-critical notice
+      - operational alert
+      - operational flow order
+      - OFO
+      - balancing alert
+      - strained operating condition
+      - SOC
+      - force majeure
+      - end of force majeure
+      - capacity posting
+      - maintenance posting
+      - outage posting
+      - scheduling change
+      - nomination window change
+      - receipt point restriction
+      - delivery point restriction
+      - secondary path restriction
+      - firm service curtailment
+      - interruptible curtailment
+      - rate schedule limitation
+
+    measurement_capacity_terms:
+      - Dth
+      - MMBtu
+      - Mcf
+      - Bcf/d
+      - MDQ reduction
+      - MAOP
+      - capacity derate
+      - segment limit
+      - design capacity
+      - hourly limit
+      - daily limit
+      - OFO penalties
+      - imbalance penalty
+      - cashout
+
+  weather_environmental:
+    severe_cold_heat:
+      - cold snap
+      - extreme cold
+      - polar vortex
+      - deep freeze
+      - arctic blast
+      - freeze-off
+      - hydrate formation
+      - methanol injection failure
+      - heatwave
+      - extreme heat
+      - thermal derate
+
+    storms_floods_fires:
+      - winter storm
+      - ice storm
+      - blizzard
+      - hailstorm
+      - lightning strike
+      - severe thunderstorm
+      - high winds
+      - derecho
+      - hurricane
+      - tropical storm
+      - storm surge
+      - flooding
+      - flash flood
+      - wildfire
+      - smoke impacts
+      - drought
+
+    geophysical_events:
+      - earthquake
+      - aftershock
+      - volcanic ash
+      - landslide
+      - mudslide
+      - subsidence
+      - sinkhole
+      - permafrost thaw
+
+    environmental_events:
+      - environmental incident
+      - environmental hazard
+      - methane release
+      - greenhouse gas release
+      - air permit exceedance
+      - flare exceedance
+      - opacity exceedance
+      - water contamination
+      - soil contamination
+      - wetland impact
+      - wildlife impact
+      - fish kill
+      - hazmat spill
+      - remediation order
+
+  regulatory_legal_governance:
+    agencies_instruments:
+      - PHMSA advisory bulletin
+      - PHMSA corrective action order
+      - CAO
+      - emergency order
+      - safety order
+      - NOPV
+      - notice of probable violation
+      - consent agreement
+      - consent decree
+      - FERC order
+      - FERC notice
+      - DOE order
+      - EPA action
+      - state PUC order
+      - injunction
+      - moratorium
+      - permit denial
+      - permit suspension
+      - permit revocation
+      - enforcement action
+      - civil penalty
+      - fine
+
+    codes_standards:
+      - 49 CFR Part 191
+      - 49 CFR Part 192
+      - 49 CFR Part 193
+      - 49 CFR Part 195
+      - 49 CFR Part 199
+      - ASME B31.8
+      - API 1160
+      - API 570
+      - API 1130
+      - NACE SP0169
+      - NFPA 59A
+      - ISA 62443
+
+    investigations_reporting:
+      - NTSB investigation
+      - incident reportable
+      - significant incident
+      - safety data submission
+      - annual report
+      - failure analysis
+      - root cause analysis
+      - metallurgical analysis
+      - corrective action plan
+      - CAP
+      - integrity verification
+
+    public_affairs:
+      - press release
+      - community advisory
+      - public meeting
+      - emergency notification
+      - reverse 911
+      - siren activation
+      - media briefing
+
+  emergency_response_safety:
+    response_actions:
+      - emergency response
+      - incident command system
+      - ICS activation
+      - unified command
+      - NIMS
+      - mutual aid
+      - evacuation
+      - shelter in place
+      - perimeter control
+      - hot zone
+      - warm zone
+      - cold zone
+      - road closure
+      - staging area
+      - demobilization
+
+    detection_alarms:
+      - methane detector alarm
+      - H2S alarm
+      - LEL exceedance
+      - gas-in-air alarm
+      - firewater system activation
+      - deluge activation
+      - sprinkler activation
+
+    medical_safety:
+      - worker injury
+      - lost time incident
+      - recordable incident
+      - fatality
+      - casualty
+      - OSHA citation
+      - PPE noncompliance
+      - stop work authority
+
+  market_financial_signals:
+    market_impacts:
+      - stock price drop
+      - equity selloff
+      - profit warning
+      - guidance cut
+      - earnings miss
+      - dividend suspension
+      - credit downgrade
+      - rating watch negative
+      - outlook negative
+
+    commodity_price:
+      - price spike
+      - price crash
+      - volatility surge
+      - futures limit up
+      - futures limit down
+      - basis blowout
+      - basis widening
+      - basis collapse
+      - negative pricing
+
+    hubs_basins_examples:
+      - Henry Hub
+      - Waha basis
+      - AECO basis
+      - SoCal Citygate
+      - PG&E Citygate
+      - Chicago Citygate
+      - Dominion South
+      - Tetco M2
+      - Transco Zone 5
+      - Northeast basis
+      - Gulf Coast basis
+
+  upstream_midstream_downstream_links:
+    production_processing:
+      - freeze-offs
+      - well shut-ins
+      - gathering system outage
+      - plant outage
+      - gas plant fire
+      - cryo unit failure
+      - NGL recovery outage
+      - residue gas curtailment
+      - upset at processing plant
+
+    storage:
+      - storage field leak
+      - storage well failure
+      - casing integrity loss
+      - withdrawal restriction
+      - injection restriction
+      - working gas shortfall
+      - deliverability drop
+      - cavern integrity issue
+      - aquifer storage upset
+      - salt cavern remediation
+
+    power_generation_interdependence:
+      - power outage
+      - blackout
+      - brownout
+      - grid emergency
+      - transmission outage
+      - substation fire
+      - generator trip
+      - gas-fired plant outage
+      - cold weather load shed
+      - load curtailment
+
+  lng_maritime_offshore:
+    lng_terminals:
+      - LNG terminal outage
+      - LNG terminal fire
+      - berth damage
+      - jetty damage
+      - loading arm failure
+      - vapor return failure
+      - boil-off gas system failure
+      - recondenser failure
+      - cold box failure
+      - sendout reduction
+      - sendout halt
+
+    shipping_offshore:
+      - LNG carrier delay
+      - port closure
+      - channel closure
+      - fog closure
+      - weather window missed
+      - tug strike
+      - pilot shortage
+      - offshore pipeline leak
+      - subsea pipeline damage
+      - platform shutdown
+      - topside fire
+      - riser damage
+
+  commercial_contractual:
+    service_contracts:
+      - force majeure declaration
+      - OFO penalties
+      - imbalance penalties
+      - firm service curtailment
+      - interruptible service cut
+      - capacity recall
+      - park and loan suspension
+      - wheeling suspension
+      - rate case filing
+      - tariff change
+      - open season cancellation
+      - precedent agreement termination
+
+    scheduling_balancing:
+      - day-ahead restriction
+      - intraday restriction
+      - cycle 1 nomination cut
+      - cycle 2 nomination cut
+      - balancing alert level 1
+      - balancing alert level 2
+      - balancing alert level 3
+
+  supply_chain_labour_assets:
+    logistics_spares:
+      - parts shortage
+      - spares shortage
+      - long lead time
+      - vendor quality issue
+      - counterfeit part
+      - warranty failure
+      - rental compressor delay
+      - mobile generator shortage
+
+    workforce:
+      - labor strike
+      - union action
+      - staffing shortage
+      - contractor walk-off
+      - safety stand-down
+      - training lapse
+
+  geographic_tokens_examples:
+    basins_regions:
+      - Permian
+      - Delaware Basin
+      - Midland Basin
+      - Eagle Ford
+      - Bakken
+      - Williston
+      - DJ Basin
+      - Niobrara
+      - SCOOP
+      - STACK
+      - Powder River
+      - San Juan
+      - Piceance
+      - Barnett
+      - Fayetteville
+      - Haynesville
+      - Appalachia
+      - Marcellus
+      - Utica
+      - Gulf Coast
+      - Midcontinent
+      - Rockies
+      - Northeast
+      - Southeast
+      - Mid-Atlantic
+      - Midwest
+      - West Coast
+
+  communications_metadata:
+    publication_types:
+      - bulletin
+      - advisory
+      - notice
+      - alert
+      - update
+      - incident report
+      - preliminary report
+      - final report
+      - corrective action
+      - investigation update
+      - outage summary
+      - maintenance plan
+
+    time_filters:
+      - since:2022
+      - past week
+      - past month
+      - Q1 2022
+      - Q2 2022
+      - Q3 2022
+      - Q4 2022
+      - 2023
+      - 2024
+      - 2025
+      - winter season
+      - summer peak
+
+# --------------------------------------------------------------------------------
+# Query helpers to combine with domains.* terms
+# --------------------------------------------------------------------------------
+context_terms:
+  - natural gas
+  - gas pipeline
+  - transmission pipeline
+  - interstate pipeline
+  - gathering system
+  - compressor station
+  - meter station
+  - regulator station
+  - citygate
+  - LNG terminal
+  - storage field
+  - processing plant
+  - residue gas
+  - nominations
+  - bulletin board
+  - EBB
+
+# --------------------------------------------------------------------------------
+# Example entities/operators/locations (rotate or replace with your own lists)
+# --------------------------------------------------------------------------------
+entities_example:
+  locations:
+    - Henry Hub
+    - Waha
+    - Houston Ship Channel
+    - Agua Dulce
+    - Carthage
+    - Katy
+    - Dawn Hub
+    - AECO
+    - SoCal Citygate
+    - PG&E Citygate
+    - Chicago Citygate
+    - Dominion South
+    - Transco Zone 5
+    - Algonquin Citygate
+    - Opal
+    - Malin
+    - Cheyenne Hub
+  pipelines:
+    # Original examples
+    - Transcontinental
+    - Columbia Gas
+    - Dominion Energy Transmission
+    - ANR Pipeline
+    - Tennessee Gas Pipeline
+    - Texas Eastern
+    - Rockies Express
+    - Northern Natural
+    - Kinder Morgan
+    - TC Energy
+    - Enbridge
+    - Williams
+    # Our dataset pipeline names (top 50 most important)
+    - ANR
+    - Algonquin
+    - Alliance
+    - American Midstream
+    - Arkoma
+    - Bison
+    - Cameron
+    - Carolina
+    - Colorado Interstate
+    - Columbia
+    - Columbia Gulf
+    - Dominion
+    - East Tennessee
+    - Eastern Shore
+    - El Paso
+    - Empire
+    - Enable
+    - Equitrans
+    - Florida Gas
+    - Great Lakes
+    - Gulf South
+    - Gulf States
+    - Gulfstream
+    - Iroquois
+    - Kern River
+    - Kinder Morgan Illinois
+    - Kinder Morgan Louisiana
+    - Maritimes Northeast
+    - Midcontinent Express
+    - Millennium
+    - National Fuel
+    - Natural Gas Pipeline America
+    - Northern Border
+    - Northern Natural
+    - Northwest Pipeline
+    - Panhandle Eastern
+    - Portland Natural Gas
+    - Questar
+    - Rockies Express
+    - Ruby
+    - Sabal Trail
+    - Southern California Gas
+    - Southern Natural Gas
+    - Southern Star
+    - Tallgrass Interstate
+    - Tennessee
+    - Texas Eastern
+    - Texas Gas
+    - Transcontinental
+    - Transwestern
+    - Vector Pipeline

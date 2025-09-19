@@ -1,0 +1,46 @@
+{
+  "outputs": {
+    "columns": {
+      "entity_id": "entity_id",
+      "entity_name_canonical": "entity_name_canonical",
+      "er_confidence": "er_confidence",
+      "er_status": "er_status",
+      "er_provenance": "er_provenance"
+    },
+    "include_in_downstream": [
+      "entity_id",
+      "entity_name_canonical",
+      "er_confidence",
+      "er_status"
+    ]
+  },
+  "thresholds": {
+    "high": 0.9,
+    "low": 0.75
+  },
+  "policies": {
+    "unresolved_policy": "keep_raw_and_flag",
+    "accept_if": "score >= high",
+    "review_if": "low < score < high",
+    "reject_if": "score <= low"
+  },
+  "provenance": {
+    "store_match_method": true,
+    "store_match_features": true,
+    "store_registry_source": true
+  },
+  "mapping": {
+    "internal_to_canonical": {
+      "er_entity_id": "entity_id",
+      "er_canonical_name": "entity_name_canonical",
+      "er_score": "er_confidence",
+      "er_status": "er_status"
+    }
+  },
+  "compat": {
+    "reference_config": "config/entity_resolution.json",
+    "notes": "Aligns with fuzzy.high_similarity_threshold (0.9)."
+  }
+}
+
+

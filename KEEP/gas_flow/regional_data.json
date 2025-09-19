@@ -1,0 +1,293 @@
+{
+  "regional_state_stats": [
+    {
+      "state_abb": "AL",
+      "total_records": 431238,
+      "total_volume": 24977369775.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "AR",
+      "total_records": 896438,
+      "total_volume": 4390533498.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "AZ",
+      "total_records": 178562,
+      "total_volume": 7153763710.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "CA",
+      "total_records": 234462,
+      "total_volume": 40009317710.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "CO",
+      "total_records": 547369,
+      "total_volume": 18904738339.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "CT",
+      "total_records": 117958,
+      "total_volume": 2150010689.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "DC",
+      "total_records": 2616,
+      "total_volume": 242058446.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "DE",
+      "total_records": 59120,
+      "total_volume": 492772107.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "FL",
+      "total_records": 389184,
+      "total_volume": 6676015919.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "GA",
+      "total_records": 268672,
+      "total_volume": 5917624112.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "IA",
+      "total_records": 889180,
+      "total_volume": 10522851124.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "ID",
+      "total_records": 139104,
+      "total_volume": 7154109187.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "IL",
+      "total_records": 745065,
+      "total_volume": 17396722836.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "IN",
+      "total_records": 210229,
+      "total_volume": 5248521824.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "KS",
+      "total_records": 996163,
+      "total_volume": 3649756389.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "KY",
+      "total_records": 377748,
+      "total_volume": 8594945512.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "LA",
+      "total_records": 2849908,
+      "total_volume": 87614456898.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "MA",
+      "total_records": 217102,
+      "total_volume": 2220125703.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "MD",
+      "total_records": 36709,
+      "total_volume": 3086362351.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "ME",
+      "total_records": 74635,
+      "total_volume": 1157861499.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "MI",
+      "total_records": 284564,
+      "total_volume": 15222941639.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "MN",
+      "total_records": 867066,
+      "total_volume": 6334953006.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "MO",
+      "total_records": 309532,
+      "total_volume": 1314019873.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "MS",
+      "total_records": 736677,
+      "total_volume": 17701624367.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "MT",
+      "total_records": 125050,
+      "total_volume": 883551501.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "NC",
+      "total_records": 29898,
+      "total_volume": 3015931330.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "ND",
+      "total_records": 314171,
+      "total_volume": 8757039169.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "NE",
+      "total_records": 397799,
+      "total_volume": 5625110730.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "NH",
+      "total_records": 57357,
+      "total_volume": 740916848.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "NJ",
+      "total_records": 131621,
+      "total_volume": 10454828106.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "NM",
+      "total_records": 352615,
+      "total_volume": 7390899557.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "NV",
+      "total_records": 56466,
+      "total_volume": 1212276639.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "NY",
+      "total_records": 453369,
+      "total_volume": 17086433690.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "OH",
+      "total_records": 697089,
+      "total_volume": 28362489079.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "OK",
+      "total_records": 917358,
+      "total_volume": 11991613071.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "OR",
+      "total_records": 169554,
+      "total_volume": 5617029908.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "PA",
+      "total_records": 1580603,
+      "total_volume": 208277703357.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "RI",
+      "total_records": 25919,
+      "total_volume": 375859924.0,
+      "region": "Northeast"
+    },
+    {
+      "state_abb": "SC",
+      "total_records": 131891,
+      "total_volume": 3235472724.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "SD",
+      "total_records": 179388,
+      "total_volume": 451877076.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "TN",
+      "total_records": 415325,
+      "total_volume": 3034501525.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "TX",
+      "total_records": 2198568,
+      "total_volume": 43933657371.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "UT",
+      "total_records": 149601,
+      "total_volume": 17534241898.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "VA",
+      "total_records": 178029,
+      "total_volume": 9573389893.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "WA",
+      "total_records": 317110,
+      "total_volume": 16187177789.0,
+      "region": "West"
+    },
+    {
+      "state_abb": "WI",
+      "total_records": 462191,
+      "total_volume": 3043357840.0,
+      "region": "Midwest"
+    },
+    {
+      "state_abb": "WV",
+      "total_records": 591668,
+      "total_volume": 16556100769.0,
+      "region": "South"
+    },
+    {
+      "state_abb": "WY",
+      "total_records": 647337,
+      "total_volume": 15721719440.0,
+      "region": "West"
+    }
+  ],
+  "computation_time": 6.846947431564331
+}

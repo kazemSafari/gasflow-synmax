@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,rockies express pipeline llc,1341807.0,694962435.0,10861
+2022-04-01,rockies express pipeline llc,-4114043.0,801583337.0,12831
+2022-07-01,rockies express pipeline llc,-11977372.0,771697482.0,12978
+2022-10-01,rockies express pipeline llc,-12652502.0,701312936.0,13336
+2023-01-01,rockies express pipeline llc,-13455462.0,691807404.0,13094
+2023-04-01,rockies express pipeline llc,-9827471.0,782731683.0,13377
+2023-07-01,rockies express pipeline llc,-17443026.0,789860672.0,13524
+2023-10-01,rockies express pipeline llc,-16065803.0,787203187.0,13584
+2024-01-01,rockies express pipeline llc,-14485417.0,767798595.0,13484
+2024-04-01,rockies express pipeline llc,-2197529.0,743514009.0,13549
+2024-07-01,rockies express pipeline llc,-2114342.0,878228480.0,13831
+2024-10-01,rockies express pipeline llc,-17962322.0,852173372.0,14065
+2025-01-01,rockies express pipeline llc,-6637794.0,892868108.0,14220
+2025-04-01,rockies express pipeline llc,-6084058.0,958271840.0,14378
+2025-07-01,rockies express pipeline llc,-3455020.0,325249664.0,4898

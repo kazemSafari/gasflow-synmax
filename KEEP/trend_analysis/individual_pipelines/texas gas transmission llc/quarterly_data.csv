@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,"texas gas transmission, llc",-8968860.0,686968282.0,36704
+2022-04-01,"texas gas transmission, llc",-2967452.0,688447242.0,36864
+2022-07-01,"texas gas transmission, llc",-17478859.0,696165085.0,28301
+2022-10-01,"texas gas transmission, llc",-4677174.0,709288648.0,28533
+2023-01-01,"texas gas transmission, llc",10409081.0,665308491.0,27564
+2023-04-01,"texas gas transmission, llc",-7597942.0,710053886.0,28231
+2023-07-01,"texas gas transmission, llc",-15130754.0,726227186.0,28658
+2023-10-01,"texas gas transmission, llc",-5953805.0,760976459.0,28796
+2024-01-01,"texas gas transmission, llc",-4108654.0,723630150.0,28438
+2024-04-01,"texas gas transmission, llc",-6022870.0,728997976.0,28327
+2024-07-01,"texas gas transmission, llc",-2285206.0,729548194.0,28498
+2024-10-01,"texas gas transmission, llc",-8900913.0,721332601.0,28520
+2025-01-01,"texas gas transmission, llc",-4228827.0,789387999.0,27900
+2025-04-01,"texas gas transmission, llc",-7778548.0,757543770.0,28392
+2025-07-01,"texas gas transmission, llc",-4171757.0,258654313.0,9672

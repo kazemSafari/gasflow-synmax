@@ -1,0 +1,489 @@
+{
+  "state_analysis": {
+    "AL": {
+      "total_volume": 24977369775.0,
+      "mean_volume": 57920.15,
+      "transaction_count": 431238,
+      "unique_pipelines": 17,
+      "unique_locations": 336,
+      "net_flow": -215524,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "AR": {
+      "total_volume": 4390533498.0,
+      "mean_volume": 4897.75,
+      "transaction_count": 896438,
+      "unique_pipelines": 10,
+      "unique_locations": 741,
+      "net_flow": -378496,
+      "flow_type": "Net Importer",
+      "region": "Southwest"
+    },
+    "AZ": {
+      "total_volume": 7153763710.0,
+      "mean_volume": 40063.19,
+      "transaction_count": 178562,
+      "unique_pipelines": 6,
+      "unique_locations": 146,
+      "net_flow": -144674,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "CA": {
+      "total_volume": 40009317710.0,
+      "mean_volume": 170643.08,
+      "transaction_count": 234462,
+      "unique_pipelines": 7,
+      "unique_locations": 172,
+      "net_flow": -91868,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "CO": {
+      "total_volume": 18904738339.0,
+      "mean_volume": 34537.47,
+      "transaction_count": 547369,
+      "unique_pipelines": 18,
+      "unique_locations": 395,
+      "net_flow": -10007,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "CT": {
+      "total_volume": 2150010689.0,
+      "mean_volume": 18226.92,
+      "transaction_count": 117958,
+      "unique_pipelines": 3,
+      "unique_locations": 82,
+      "net_flow": -80028,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "DC": {
+      "total_volume": 242058446.0,
+      "mean_volume": 92529.99,
+      "transaction_count": 2616,
+      "unique_pipelines": 1,
+      "unique_locations": 2,
+      "net_flow": -2616,
+      "flow_type": "Net Importer",
+      "region": "Other"
+    },
+    "DE": {
+      "total_volume": 492772107.0,
+      "mean_volume": 8335.12,
+      "transaction_count": 59120,
+      "unique_pipelines": 5,
+      "unique_locations": 43,
+      "net_flow": -52958,
+      "flow_type": "Net Importer",
+      "region": "Other"
+    },
+    "FL": {
+      "total_volume": 6676015919.0,
+      "mean_volume": 17153.88,
+      "transaction_count": 389184,
+      "unique_pipelines": 5,
+      "unique_locations": 344,
+      "net_flow": -348560,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "GA": {
+      "total_volume": 5917624112.0,
+      "mean_volume": 22025.46,
+      "transaction_count": 268672,
+      "unique_pipelines": 6,
+      "unique_locations": 188,
+      "net_flow": -213448,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "IA": {
+      "total_volume": 10522851124.0,
+      "mean_volume": 11834.33,
+      "transaction_count": 889180,
+      "unique_pipelines": 5,
+      "unique_locations": 672,
+      "net_flow": -816850,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "ID": {
+      "total_volume": 7154109187.0,
+      "mean_volume": 51429.93,
+      "transaction_count": 139104,
+      "unique_pipelines": 2,
+      "unique_locations": 129,
+      "net_flow": -102972,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "IL": {
+      "total_volume": 17396722836.0,
+      "mean_volume": 23349.27,
+      "transaction_count": 745065,
+      "unique_pipelines": 20,
+      "unique_locations": 508,
+      "net_flow": -444343,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "IN": {
+      "total_volume": 5248521824.0,
+      "mean_volume": 24965.74,
+      "transaction_count": 210229,
+      "unique_pipelines": 12,
+      "unique_locations": 142,
+      "net_flow": -113923,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "KS": {
+      "total_volume": 3649756389.0,
+      "mean_volume": 3663.81,
+      "transaction_count": 996163,
+      "unique_pipelines": 14,
+      "unique_locations": 738,
+      "net_flow": -542603,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "KY": {
+      "total_volume": 8594945512.0,
+      "mean_volume": 22753.12,
+      "transaction_count": 377748,
+      "unique_pipelines": 10,
+      "unique_locations": 270,
+      "net_flow": -70114,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "LA": {
+      "total_volume": 87614456898.0,
+      "mean_volume": 30742.91,
+      "transaction_count": 2849908,
+      "unique_pipelines": 48,
+      "unique_locations": 2321,
+      "net_flow": 298448,
+      "flow_type": "Net Exporter",
+      "region": "Southwest"
+    },
+    "MA": {
+      "total_volume": 2220125703.0,
+      "mean_volume": 10226.19,
+      "transaction_count": 217102,
+      "unique_pipelines": 5,
+      "unique_locations": 164,
+      "net_flow": -138834,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "MD": {
+      "total_volume": 3086362351.0,
+      "mean_volume": 84076.45,
+      "transaction_count": 36709,
+      "unique_pipelines": 6,
+      "unique_locations": 27,
+      "net_flow": -22187,
+      "flow_type": "Net Importer",
+      "region": "Other"
+    },
+    "ME": {
+      "total_volume": 1157861499.0,
+      "mean_volume": 15513.65,
+      "transaction_count": 74635,
+      "unique_pipelines": 3,
+      "unique_locations": 54,
+      "net_flow": -41723,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "MI": {
+      "total_volume": 15222941639.0,
+      "mean_volume": 53495.67,
+      "transaction_count": 284564,
+      "unique_pipelines": 12,
+      "unique_locations": 196,
+      "net_flow": -98124,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "MN": {
+      "total_volume": 6334953006.0,
+      "mean_volume": 7306.19,
+      "transaction_count": 867066,
+      "unique_pipelines": 6,
+      "unique_locations": 606,
+      "net_flow": -663476,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "MO": {
+      "total_volume": 1314019873.0,
+      "mean_volume": 4245.18,
+      "transaction_count": 309532,
+      "unique_pipelines": 12,
+      "unique_locations": 236,
+      "net_flow": -275064,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "MS": {
+      "total_volume": 17701624367.0,
+      "mean_volume": 24029.02,
+      "transaction_count": 736677,
+      "unique_pipelines": 25,
+      "unique_locations": 567,
+      "net_flow": -258741,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "MT": {
+      "total_volume": 883551501.0,
+      "mean_volume": 7065.59,
+      "transaction_count": 125050,
+      "unique_pipelines": 2,
+      "unique_locations": 95,
+      "net_flow": -85642,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "NC": {
+      "total_volume": 3015931330.0,
+      "mean_volume": 100874.02,
+      "transaction_count": 29898,
+      "unique_pipelines": 4,
+      "unique_locations": 23,
+      "net_flow": -17180,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "ND": {
+      "total_volume": 8757039169.0,
+      "mean_volume": 27873.48,
+      "transaction_count": 314171,
+      "unique_pipelines": 5,
+      "unique_locations": 221,
+      "net_flow": -158927,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "NE": {
+      "total_volume": 5625110730.0,
+      "mean_volume": 14140.59,
+      "transaction_count": 397799,
+      "unique_pipelines": 6,
+      "unique_locations": 312,
+      "net_flow": -353945,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "NH": {
+      "total_volume": 740916848.0,
+      "mean_volume": 12917.64,
+      "transaction_count": 57357,
+      "unique_pipelines": 4,
+      "unique_locations": 43,
+      "net_flow": -38515,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "NJ": {
+      "total_volume": 10454828106.0,
+      "mean_volume": 79431.31,
+      "transaction_count": 131621,
+      "unique_pipelines": 5,
+      "unique_locations": 93,
+      "net_flow": -77017,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "NM": {
+      "total_volume": 7390899557.0,
+      "mean_volume": 20960.25,
+      "transaction_count": 352615,
+      "unique_pipelines": 8,
+      "unique_locations": 285,
+      "net_flow": -16115,
+      "flow_type": "Net Importer",
+      "region": "Other"
+    },
+    "NV": {
+      "total_volume": 1212276639.0,
+      "mean_volume": 21469.14,
+      "transaction_count": 56466,
+      "unique_pipelines": 4,
+      "unique_locations": 45,
+      "net_flow": -42450,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "NY": {
+      "total_volume": 17086433690.0,
+      "mean_volume": 37687.7,
+      "transaction_count": 453369,
+      "unique_pipelines": 16,
+      "unique_locations": 277,
+      "net_flow": -93551,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "OH": {
+      "total_volume": 28362489079.0,
+      "mean_volume": 40687.04,
+      "transaction_count": 697089,
+      "unique_pipelines": 13,
+      "unique_locations": 532,
+      "net_flow": -98547,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "OK": {
+      "total_volume": 11991613071.0,
+      "mean_volume": 13071.9,
+      "transaction_count": 917358,
+      "unique_pipelines": 17,
+      "unique_locations": 681,
+      "net_flow": 156874,
+      "flow_type": "Net Exporter",
+      "region": "Southwest"
+    },
+    "OR": {
+      "total_volume": 5617029908.0,
+      "mean_volume": 33128.27,
+      "transaction_count": 169554,
+      "unique_pipelines": 5,
+      "unique_locations": 140,
+      "net_flow": -135274,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "PA": {
+      "total_volume": 208277703357.0,
+      "mean_volume": 131771.04,
+      "transaction_count": 1580603,
+      "unique_pipelines": 20,
+      "unique_locations": 1164,
+      "net_flow": 586493,
+      "flow_type": "Net Exporter",
+      "region": "Northeast"
+    },
+    "RI": {
+      "total_volume": 375859924.0,
+      "mean_volume": 14501.33,
+      "transaction_count": 25919,
+      "unique_pipelines": 2,
+      "unique_locations": 21,
+      "net_flow": -24659,
+      "flow_type": "Net Importer",
+      "region": "Northeast"
+    },
+    "SC": {
+      "total_volume": 3235472724.0,
+      "mean_volume": 24531.41,
+      "transaction_count": 131891,
+      "unique_pipelines": 4,
+      "unique_locations": 100,
+      "net_flow": -106657,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "SD": {
+      "total_volume": 451877076.0,
+      "mean_volume": 2518.99,
+      "transaction_count": 179388,
+      "unique_pipelines": 4,
+      "unique_locations": 127,
+      "net_flow": -123894,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "TN": {
+      "total_volume": 3034501525.0,
+      "mean_volume": 7306.33,
+      "transaction_count": 415325,
+      "unique_pipelines": 12,
+      "unique_locations": 314,
+      "net_flow": -335239,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "TX": {
+      "total_volume": 43933657371.0,
+      "mean_volume": 19982.85,
+      "transaction_count": 2198568,
+      "unique_pipelines": 30,
+      "unique_locations": 1665,
+      "net_flow": 56966,
+      "flow_type": "Net Exporter",
+      "region": "Southwest"
+    },
+    "UT": {
+      "total_volume": 17534241898.0,
+      "mean_volume": 117206.72,
+      "transaction_count": 149601,
+      "unique_pipelines": 5,
+      "unique_locations": 127,
+      "net_flow": -9575,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "VA": {
+      "total_volume": 9573389893.0,
+      "mean_volume": 53774.33,
+      "transaction_count": 178029,
+      "unique_pipelines": 7,
+      "unique_locations": 128,
+      "net_flow": -91789,
+      "flow_type": "Net Importer",
+      "region": "Southeast"
+    },
+    "WA": {
+      "total_volume": 16187177789.0,
+      "mean_volume": 51045.94,
+      "transaction_count": 317110,
+      "unique_pipelines": 3,
+      "unique_locations": 281,
+      "net_flow": -229572,
+      "flow_type": "Net Importer",
+      "region": "West"
+    },
+    "WI": {
+      "total_volume": 3043357840.0,
+      "mean_volume": 6584.63,
+      "transaction_count": 462191,
+      "unique_pipelines": 6,
+      "unique_locations": 316,
+      "net_flow": -324063,
+      "flow_type": "Net Importer",
+      "region": "Midwest"
+    },
+    "WV": {
+      "total_volume": 16556100769.0,
+      "mean_volume": 27982.08,
+      "transaction_count": 591668,
+      "unique_pipelines": 9,
+      "unique_locations": 453,
+      "net_flow": 401960,
+      "flow_type": "Net Exporter",
+      "region": "Southeast"
+    },
+    "WY": {
+      "total_volume": 15721719440.0,
+      "mean_volume": 24286.76,
+      "transaction_count": 647337,
+      "unique_pipelines": 16,
+      "unique_locations": 488,
+      "net_flow": 53901,
+      "flow_type": "Net Exporter",
+      "region": "West"
+    }
+  },
+  "flow_balance_distribution": {
+    "Net Importer": 42,
+    "Net Exporter": 6
+  },
+  "computation_time": 5.0446391105651855
+}

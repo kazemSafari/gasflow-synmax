@@ -1,0 +1,36 @@
+{
+  "dashboard_ports": {
+    "news_search": {
+      "name": "Pipeline News & Incident Story Dashboard",
+      "port": 8050,
+      "path": "src.news_search.story_dashboard",
+      "description": "Interactive dashboard for exploring pipeline incidents with news integration and operational impact analysis"
+    },
+    "trend_analysis": {
+      "name": "Pipeline Trend Analysis Dashboard", 
+      "port": 8051,
+      "path": "src.trend_analysis.dashboard",
+      "description": "Comprehensive trend analysis with statistical profiling, comparative analysis, and interactive visualizations"
+    },
+    "clustering": {
+      "name": "Pipeline Clustering Analysis Dashboard",
+      "port": 8052, 
+      "path": "src.clustering.dashboard",
+      "description": "Interactive exploration of pipeline behavioral clusters with feature analysis and netflow curves"
+    },
+    "pipeline_gas_flow": {
+      "name": "Pipeline Gas Flow Visualization Dashboard",
+      "port": 8053,
+      "path": "src.pipeline_gas_flow.dashboard", 
+      "description": "Comprehensive gas flow visualization dashboard with transaction analysis, geographic distribution, and interactive flow mapping"
+    }
+  },
+  "host": "127.0.0.1",
+  "next_available_port": 8054,
+  "reserved_ports": [8050, 8051, 8052, 8053],
+  "metadata": {
+    "created": "2025-09-18",
+    "purpose": "Centralized port management for multiple simultaneous Dash dashboards",
+    "usage": "Import this config to get assigned ports and avoid conflicts"
+  }
+}

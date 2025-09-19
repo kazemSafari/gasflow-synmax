@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,columbia gulf transmission company,10244072.0,540037400.0,10350
+2022-04-01,columbia gulf transmission company,8616248.0,528650478.0,10465
+2022-07-01,columbia gulf transmission company,11687053.0,585589211.0,10498
+2022-10-01,columbia gulf transmission company,14003169.0,672839863.0,10384
+2023-01-01,columbia gulf transmission company,10768965.0,603388585.0,10119
+2023-04-01,columbia gulf transmission company,9143540.0,606277428.0,10231
+2023-07-01,columbia gulf transmission company,10410410.0,637797778.0,10304
+2023-10-01,columbia gulf transmission company,13354796.0,686091846.0,10149
+2024-01-01,columbia gulf transmission company,9447861.0,638475299.0,9944
+2024-04-01,columbia gulf transmission company,11389668.0,607973204.0,9977
+2024-07-01,columbia gulf transmission company,11231373.0,611965069.0,10034
+2024-10-01,columbia gulf transmission company,11775864.0,589332114.0,9844
+2025-01-01,columbia gulf transmission company,12678366.0,603258762.0,9634
+2025-04-01,columbia gulf transmission company,21979785.0,616296619.0,9842
+2025-07-01,columbia gulf transmission company,2075203.0,213171145.0,3362

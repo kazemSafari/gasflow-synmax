@@ -1,0 +1,33 @@
+{
+  "stage0": {
+    "schema_present": true,
+    "date_parsed": true,
+    "report_paths": ["results/temporal_analysis/eda/preliminary/*"]
+  },
+  "stage1": {
+    "no_er_key_imputation": true,
+    "dedupe": {"method": "exact_row", "max_dupe_rate_pct": 0.5}
+  },
+  "stage3": {
+    "er_coverage_min_pct": 95.0,
+    "low_confidence_max_pct": 15.0,
+    "unresolved_max_pct": 5.0,
+    "confidence_thresholds": {"high": 0.9, "low": 0.75}
+  },
+  "stage4": {
+    "collision_max_pct": 0.1,
+    "imputation_max_pct": 10.0,
+    "ffill_limit_days": 3,
+    "bfill_limit_days": 1
+  },
+  "stage6": {
+    "schemas": {
+      "patterns": "config/analytics_schemas.json#patterns",
+      "anomalies": "config/analytics_schemas.json#anomalies",
+      "hypotheses": "config/analytics_schemas.json#hypotheses"
+    },
+    "required_outputs": ["patterns", "anomalies", "hypotheses"]
+  }
+}
+
+

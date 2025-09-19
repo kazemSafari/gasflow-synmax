@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,"columbia gas transmission, llc",9784187169.0,11246474767.0,102298
+2022-04-01,"columbia gas transmission, llc",6735707230.0,8012713530.0,102958
+2022-07-01,"columbia gas transmission, llc",14906845112.0,16184165534.0,103388
+2022-10-01,"columbia gas transmission, llc",20009284026.0,21365172048.0,102464
+2023-01-01,"columbia gas transmission, llc",11357890946.0,12725951142.0,99720
+2023-04-01,"columbia gas transmission, llc",7660728561.0,8920239001.0,100255
+2023-07-01,"columbia gas transmission, llc",21416414.0,1257466000.0,100696
+2023-10-01,"columbia gas transmission, llc",11042516.0,1358179180.0,99478
+2024-01-01,"columbia gas transmission, llc",35853788.0,1473761366.0,98090
+2024-04-01,"columbia gas transmission, llc",20749516.0,1251897612.0,98519
+2024-07-01,"columbia gas transmission, llc",15247796.0,1243204620.0,99268
+2024-10-01,"columbia gas transmission, llc",12544701.0,1271150713.0,98388
+2025-01-01,"columbia gas transmission, llc",16834933.0,1384226877.0,95825
+2025-04-01,"columbia gas transmission, llc",19547806.0,1216168864.0,97276
+2025-07-01,"columbia gas transmission, llc",5241896.0,397494592.0,33172

@@ -1,0 +1,16 @@
+date,pipeline_name,netflow,absolute_flow,transaction_count
+2022-01-01,"texas eastern transmission, lp",44504999.0,2445814543.0,78318
+2022-04-01,"texas eastern transmission, lp",49501788.0,2079876692.0,79236
+2022-07-01,"texas eastern transmission, lp",53724614.0,2305008258.0,80194
+2022-10-01,"texas eastern transmission, lp",-1176245.0,2328403875.0,79415
+2023-01-01,"texas eastern transmission, lp",43805175.0,2455753235.0,77273
+2023-04-01,"texas eastern transmission, lp",33359881.0,2127149131.0,78445
+2023-07-01,"texas eastern transmission, lp",47386373.0,2388355105.0,79513
+2023-10-01,"texas eastern transmission, lp",39139480.0,2476809018.0,79664
+2024-01-01,"texas eastern transmission, lp",61799658.0,2655314018.0,78850
+2024-04-01,"texas eastern transmission, lp",29186398.0,2207334162.0,79167
+2024-07-01,"texas eastern transmission, lp",-1270245.0,2286106497.0,79969
+2024-10-01,"texas eastern transmission, lp",13931847.0,2435078395.0,80109
+2025-01-01,"texas eastern transmission, lp",43698920.0,2795940138.0,77089
+2025-04-01,"texas eastern transmission, lp",17676129.0,2462177773.0,66979
+2025-07-01,"texas eastern transmission, lp",17509833.0,908278543.0,22720

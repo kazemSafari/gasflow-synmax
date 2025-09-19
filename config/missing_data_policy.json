@@ -1,0 +1,22 @@
+{
+  "pre_er": {
+    "do_not_impute": ["pipeline_name", "loc_name", "connecting_pipeline", "connecting_entity", "eff_gas_day", "rec_del_sign"],
+    "numeric": {"strategy": "median", "apply_to": ["scheduled_quantity"], "flag_column_suffix": "_imputed_pre_er"},
+    "categorical": {"strategy": "add_unknown_class", "flag_column_suffix": "_imputed_pre_er"},
+    "datetime": {"strategy": "none"}
+  },
+  "post_er": {
+    "within_entity_time_series": {
+      "order_by": "eff_gas_day",
+      "ffill_limit": 3,
+      "bfill_limit": 1,
+      "median_backstop": true,
+      "flag_column_suffix": "_imputed_post_er"
+    },
+    "bounds": {
+      "scheduled_quantity": {"non_negative": true}
+    }
+  }
+}
+
+

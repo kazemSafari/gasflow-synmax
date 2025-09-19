@@ -1,0 +1,73 @@
+{
+  "category_netflow": {
+    "LDC": {
+      "net_flow": -6825400,
+      "transaction_count": 7530692
+    },
+    "Industrial": {
+      "net_flow": -2113682,
+      "transaction_count": 2218264
+    },
+    "Power": {
+      "net_flow": -1010509,
+      "transaction_count": 1107599
+    },
+    "Segment": {
+      "net_flow": -31765,
+      "transaction_count": 313711
+    },
+    "Unknown": {
+      "net_flow": -13874,
+      "transaction_count": 19568
+    },
+    "Pipeline Fuel": {
+      "net_flow": -7895,
+      "transaction_count": 7895
+    },
+    "Linepack": {
+      "net_flow": 7,
+      "transaction_count": 1321
+    },
+    "Park & Loan": {
+      "net_flow": 93,
+      "transaction_count": 18875
+    },
+    "Not Classified": {
+      "net_flow": 1127,
+      "transaction_count": 9335
+    },
+    "Accounting": {
+      "net_flow": 3687,
+      "transaction_count": 106797
+    },
+    "Storage": {
+      "net_flow": 4297,
+      "transaction_count": 673215
+    },
+    "LNG": {
+      "net_flow": 5814,
+      "transaction_count": 68806
+    },
+    "Other": {
+      "net_flow": 7247,
+      "transaction_count": 35539
+    },
+    "Pooling Point": {
+      "net_flow": 8044,
+      "transaction_count": 125990
+    },
+    "Compressor": {
+      "net_flow": 21400,
+      "transaction_count": 47400
+    },
+    "Interconnect": {
+      "net_flow": 42585,
+      "transaction_count": 4604133
+    },
+    "Production": {
+      "net_flow": 3973722,
+      "transaction_count": 5550138
+    }
+  },
+  "computation_time": 0.9690580368041992
+}
