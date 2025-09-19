@@ -35,11 +35,11 @@ print(f"Dataset ready: {canonical_path}")
 
 **Direct Script Execution:**
 ```bash
-# Method 1: Module execution
-python -m src.preprocessing.canonical_dataset
-
-# Method 2: Direct execution  
+# Direct execution (recommended)
 python src/preprocessing/canonical_dataset.py
+
+# Alternative: Module execution (requires package setup)
+python -m src.preprocessing.canonical_dataset
 ```
 
 ### Quick Dataset Info
@@ -231,7 +231,7 @@ else:
 ```bash
 # Enable detailed logging
 export LOGURU_LEVEL=DEBUG
-python -m src.preprocessing.canonical_dataset
+python src/preprocessing/canonical_dataset.py
 ```
 
 ---

@@ -27,7 +27,7 @@ Interactive Dash dashboard for exploring pipeline clustering analysis results. D
 
 #### Option 2: Python Module
 ```bash
-python -m src.clustering.dashboard
+python src/clustering/run_dashboard.py
 ```
 
 #### Option 3: Direct Python
@@ -62,10 +62,10 @@ If clustering results are missing, run:
 
 ```bash
 # Generate clustering analysis
-python -m src.clustering.canonical_clustering
+python src/clustering/canonical_clustering.py
 
 # Generate violin plots (SHAP analysis)
-python -m src.clustering.shap_explainer
+python src/clustering/shap_explainer.py
 ```
 
 ### Dependencies
@@ -132,8 +132,8 @@ Dashboard uses the same color scheme as the static clustering analysis:
 ```
 **Solution**: Run the clustering analysis first:
 ```bash
-python -m src.clustering.canonical_clustering
-python -m src.clustering.shap_explainer
+python src/clustering/canonical_clustering.py
+python src/clustering/shap_explainer.py
 ```
 
 **Port Already in Use**:
@@ -142,7 +142,7 @@ Address already in use
 ```
 **Solution**: Kill the existing process or use a different port:
 ```bash
-python -m src.clustering.dashboard --port 8051
+python src/clustering/run_dashboard.py --port 8051
 ```
 
 **Import Errors**:

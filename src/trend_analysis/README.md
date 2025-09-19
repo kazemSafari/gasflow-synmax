@@ -38,7 +38,7 @@ src/trend_analysis/
 ├── pipeline_profiler.py      # Individual pipeline deep-dive analysis
 ├── trend_metrics.py          # Statistical calculation utilities
 ├── visualizations.py         # Comprehensive plotting suite
-├── dashboard.py              # Interactive Streamlit dashboard
+├── run_dashboard.py         # Interactive Dash dashboard
 ├── run_analysis.py          # Main execution orchestrator
 └── __init__.py              # Module initialization
 ```
@@ -99,7 +99,7 @@ trend_analysis:
 
 3. **Launch Interactive Dashboard**:
    ```bash
-   streamlit run src/trend_analysis/dashboard.py
+   python src/trend_analysis/run_dashboard.py
    ```
 
 ### Python API Usage

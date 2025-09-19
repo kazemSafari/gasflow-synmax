@@ -52,7 +52,7 @@ python src/news_search/run_dashboard.py
 **Entity-driven search:**
 ```bash
 # Search pipeline entities for news incidents  
-scripts/run_canonical_news_search.sh --limit-entities 50
+./scripts/run_canonical_news_search.sh --limit-entities 50
 
 # Or direct Python execution
 python -m src.news_search.canonical_news_search --since 2022-01-01 --max-workers 16 --max-per-entity 20

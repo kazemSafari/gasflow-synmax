@@ -68,10 +68,10 @@ python src/pipeline_gas_flow/precompute_data.py
 ### Legacy Static Generators
 ```bash
 # Generate static PNG charts (legacy)
-python -m src.pipeline_gas_flow.analysis_charts
+python src/pipeline_gas_flow/analysis_charts.py
 
 # Generate HTML maps (legacy) 
-python -m src.pipeline_gas_flow.interactive_maps
+python src/pipeline_gas_flow/interactive_maps.py
 ```
 
 ## Cache Structure (KEEP/gas_flow/)
