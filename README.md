@@ -1,4 +1,4 @@
-# Synmax Natural Gas Pipeline Analysis Suite
+# Natural Gas Pipeline Analysis Suite
 
 **Domain-organized data analysis system for natural gas pipeline data**
 
